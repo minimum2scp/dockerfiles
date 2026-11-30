@@ -225,7 +225,7 @@ ii   util-linux-extra         2.38.1-5+deb12u3                amd64  interactive
 ii   vim-common               2:9.0.1378-2+deb12u2            all    Vi IMproved - Common files
 ii   vim-tiny                 2:9.0.1378-2+deb12u2            amd64  Vi IMproved - enhanced vi editor - compact version
 ii   whiptail                 0.52.23-1+b1                    amd64  Displays user-friendly dialog boxes from shell scripts
-ii   zlib1g                   1:1.2.13.dfsg-1                 amd64  compression library - runtime
+ii   zlib1g                   1:1.2.13.dfsg-1+deb12u1         amd64  compression library - runtime
 ii   zsh                      5.9-4+b15                       amd64  shell with lots of features
 ii   zsh-common               5.9-4                           all    architecture independent files for Zsh
 ii   zstd                     1.5.4+dfsg2-5+deb12u1           amd64  fast lossless compression algorithm -- CLI tool
