@@ -68,7 +68,7 @@ ii   bash                         5.3-4+b1                   amd64  GNU Bourne A
 ii   bsdextrautils                2.42.4-1                   amd64  extra utilities from 4.4BSD-Lite
 ii   bsdutils                     1:2.42.4-1                 amd64  basic utilities from 4.4BSD-Lite
 ii   bzip2                        1.0.8-7                    amd64  high-quality block-sorting file compressor - utilities
-ii   ca-certificates              20261123                   all    Common CA certificates
+ii   ca-certificates              20261130                   all    Common CA certificates
 ii   coreutils                    9.12-0.3                   amd64  GNU core utilities
 ii   cron                         3.0pl1-214                 amd64  process scheduling daemon
 ii   cron-daemon-common           3.0pl1-214                 all    process scheduling daemon's configuration files
@@ -81,7 +81,7 @@ ii   diffutils                    1:3.12-1                   amd64  File compari
 ii   dpkg                         1.23.12                    amd64  Debian package management system
 ii   etckeeper                    1.18.23-2.1                all    store /etc in git, mercurial, brz or darcs
 ii   findutils                    4.11.0-3                   amd64  utilities for finding files--find, xargs
-ii   gcc-16-base                  16.2.0-5                   amd64  GCC, the GNU Compiler Collection (base package)
+ii   gcc-16-base                  16.2.0-6                   amd64  GCC, the GNU Compiler Collection (base package)
 ii   git                          1:2.55.0-1                 amd64  fast, scalable, distributed revision control system
 ii   git-man                      1:2.55.0-1                 all    fast, scalable, distributed revision control system (manual pages)
 ii   grep                         3.12-1                     amd64  GNU grep, egrep and fgrep
@@ -116,11 +116,11 @@ ii   libdb5.3t64                  5.3.28+dfsg2-12            amd64  Berkeley v5.
 ii   libdebconfclient0            0.283                      amd64  Debian Configuration Management System (C-implementation library)
 ii   liberror-perl                0.17031-1                  all    Perl module for error/exception handling in an OO-ish way
 ii   libestr0                     0.1.11-2+b2                amd64  Helper functions for handling strings (lib)
-ii   libexpat1                    2.11.0-1                   amd64  XML parsing C library - runtime library
+ii   libexpat1                    2.11.0-2                   amd64  XML parsing C library - runtime library
 ii   libfastjson4                 1.2609.0-1                 amd64  fast json library for C
-ii   libffi8                      3.8.0-2                    amd64  Foreign Function Interface library runtime
+ii   libffi8                      3.8.2-1                    amd64  Foreign Function Interface library runtime
 ii   libfido2-1                   1.17.0-2                   amd64  library for generating and verifying FIDO 2.0 objects
-ii   libgcc-s1                    16.2.0-5                   amd64  GCC support library
+ii   libgcc-s1                    16.2.0-6                   amd64  GCC support library
 ii   libgdbm-compat4t64           1.26-1+b2                  amd64  GNU dbm database routines (legacy support runtime version) 
 ii   libgdbm6t64                  1.26-1+b2                  amd64  GNU dbm database routines (runtime version) 
 ii   libgmp10                     2:6.3.0+dfsg-5+b2          amd64  Multiprecision arithmetic library
@@ -170,14 +170,14 @@ ii   libsmartcols1                2.42.4-1                   amd64  smart column
 ii   libsqlite3-0                 3.54.1-2                   amd64  SQLite 3 shared library
 ii   libssh2-1t64                 1.11.1-6                   amd64  SSH2 client-side library
 ii   libssl3t64                   3.6.5-1                    amd64  Secure Sockets Layer toolkit - shared libraries
-ii   libstdc++6                   16.2.0-5                   amd64  GNU Standard C++ Library v3
-ii   libsystemd0                  262.2-1                    amd64  systemd utility library
+ii   libstdc++6                   16.2.0-6                   amd64  GNU Standard C++ Library v3
+ii   libsystemd0                  263~rc1-1                  amd64  systemd utility library
 ii   libtasn1-6                   4.21.0-2+b1                amd64  Manage ASN.1 structures (runtime)
 ii   libtext-charwidth-perl       0.04-12+b2                 amd64  get display widths of characters on the terminal
 ii   libtext-wrapi18n-perl        0.06-11                    all    internationalized substitute of Text::Wrap
 ii   libtinfo6                    6.6+20260608-2             amd64  shared low-level terminfo library for terminal handling
 ii   libuchardet0                 0.0.8-2+b2                 amd64  universal charset detection library - shared library
-ii   libudev1                     262.2-1                    amd64  libudev shared library
+ii   libudev1                     263~rc1-1                  amd64  libudev shared library
 ii   libunistring5                1.4.2-1                    amd64  Unicode string library for C
 ii   libuuid1                     2.42.4-1                   amd64  Universally Unique ID library
 ii   libwrap0                     7.6.q-37                   amd64  Wietse Venema's TCP wrappers library
@@ -214,7 +214,7 @@ ii   sensible-utils               0.0.26                     all    Utilities fo
 ii   sqv                          1.5.0-1                    amd64  OpenPGP signature verification program from Sequoia
 ii   startpar                     0.67-1                     amd64  run processes in parallel and multiplex their output
 ii   sudo                         1.9.17p2-12                amd64  Provide limited super user privileges to specific users
-ii   systemd-standalone-sysusers  262.2-1                    amd64  standalone sysusers binary for use in non-systemd systems
+ii   systemd-standalone-sysusers  263~rc1-1                  amd64  standalone sysusers binary for use in non-systemd systems
 ii   sysv-rc                      3.18-2                     all    System-V-like runlevel change mechanism
 ii   sysvinit-core                3.18-2                     amd64  System-V-like init
 ii   sysvinit-utils               3.18-2                     amd64  System-V-like utilities
