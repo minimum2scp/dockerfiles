@@ -6,7 +6,7 @@
     "Depends": "passwd (>= 1:4.19.0-4)",
     "Enhances": "",
     "Essential": "no",
-    "Installed-Size": "512",
+    "Installed-Size": "524",
     "Origin": "",
     "Package": "adduser",
     "Pre-Depends": "",
@@ -17,7 +17,7 @@
     "Section": "admin",
     "Status": "install ok installed",
     "Suggests": "cron, ecryptfs-utils (>= 67-1), liblocale-gettext-perl, perl, quota",
-    "Version": "3.160",
+    "Version": "3.161",
     "binary:Package": "adduser",
     "binary:Summary": "add and remove users and groups",
     "db:Status-Abbrev": "ii ",
@@ -25,7 +25,7 @@
     "db:Status-Status": "installed",
     "db:Status-Eflag": "ok",
     "source:Package": "adduser",
-    "source:Version": "3.160"
+    "source:Version": "3.161"
   },
   {
     "Architecture": "amd64",
@@ -913,7 +913,7 @@
     "Section": "libs",
     "Status": "install ok installed",
     "Suggests": "",
-    "Version": "5.0.2-6",
+    "Version": "5.0.2-8",
     "binary:Package": "libapparmor1:amd64",
     "binary:Summary": "changehat AppArmor library",
     "db:Status-Abbrev": "ii ",
@@ -921,7 +921,7 @@
     "db:Status-Status": "installed",
     "db:Status-Eflag": "ok",
     "source:Package": "apparmor",
-    "source:Version": "5.0.2-6"
+    "source:Version": "5.0.2-8"
   },
   {
     "Architecture": "amd64",

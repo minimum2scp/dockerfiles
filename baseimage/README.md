@@ -60,7 +60,7 @@ debian      89    83  0 01:52 pts/0    R+     0:00              \_ ps -ef fww
 installed packages:
 
 ```
-ii   adduser                      3.160                      all    add and remove users and groups
+ii   adduser                      3.161                      all    add and remove users and groups
 ii   apt                          3.3.8                      amd64  commandline package manager
 ii   base-files                   14.2                       amd64  Debian base system miscellaneous files
 ii   base-passwd                  3.6.8                      amd64  Debian base system master password and group files
@@ -92,7 +92,7 @@ ii   init-system-helpers          1.69+nmu3                  all    helper tools
 ii   initscripts                  3.18-2                     all    scripts for initializing and shutting down the system
 ii   insserv                      1.27.0-1                   amd64  boot sequence organizer using LSB init.d script dependency information
 ii   libacl1                      2.4.0-1                    amd64  access control list - shared library
-ii   libapparmor1                 5.0.2-6                    amd64  changehat AppArmor library
+ii   libapparmor1                 5.0.2-8                    amd64  changehat AppArmor library
 ii   libapt-pkg7.0                3.3.8                      amd64  package management runtime library
 ii   libattr1                     1:2.6.0-1                  amd64  filesystem extended attributes handling - shared library
 ii   libaudit-common              1:4.2.1-1.3                all    Dynamic library for security auditing - common files
