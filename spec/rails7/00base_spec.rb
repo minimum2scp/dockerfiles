@@ -78,12 +78,12 @@ describe 'minimum2scp/rails7' do
 
       describe command('nodenv version-name') do
         let(:login_shell){ true }
-        its(:stdout){ should eq "26.13.1\n" }
+        its(:stdout){ should eq "26.14.0\n" }
       end
 
       [
         {
-          nodejs: '26.13.1',
+          nodejs: '26.14.0',
         },
       ].each do |v|
           describe command('nodenv versions --bare --skip-aliases') do
@@ -102,15 +102,15 @@ describe 'minimum2scp/rails7' do
       let(:login_shell){ true }
       its(:stdout){
         should eq <<~ALIASES
-          26 => 26.13.1
-          26.13 => 26.13.1
+          26 => 26.14.0
+          26.14 => 26.14.0
         ALIASES
       }
     end
 
     {
-      '26' => '26.13.1',
-      '26.13' => '26.13.1',
+      '26' => '26.14.0',
+      '26.14' => '26.14.0',
     }.each do |src, dest|
       describe file("/opt/nodenv/versions/#{src}") do
         it { should be_symlink }
