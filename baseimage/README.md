@@ -225,8 +225,8 @@ ii   tzdata                       2026f-1                    all    time zone an
 ii   ucf                          3.0056                     all    Update Configuration File(s): preserve user changes to config files
 ii   unzip                        6.0-32                     amd64  De-archiver for .zip files
 ii   util-linux                   2.42.4-1                   amd64  miscellaneous system utilities
-ii   vim-common                   2:9.2.1417-1               all    Vi IMproved - Common files
-ii   vim-tiny                     2:9.2.1417-1               amd64  Vi IMproved - enhanced vi editor - compact version
+ii   vim-common                   2:9.2.1479-1               all    Vi IMproved - Common files
+ii   vim-tiny                     2:9.2.1479-1               amd64  Vi IMproved - enhanced vi editor - compact version
 ii   whiptail                     0.52.25-2+b2               amd64  Displays user-friendly dialog boxes from shell scripts
 ii   zlib1g                       1:1.3.dfsg+really1.3.2-4   amd64  compression library - runtime
 ii   zsh                          5.9.2-1+b2                 amd64  shell with lots of features
