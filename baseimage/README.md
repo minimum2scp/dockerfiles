@@ -101,10 +101,10 @@ ii   libblkid1                    2.42.4-1                   amd64  block device
 ii   libbrotli1                   1.2.1-1                    amd64  library implementing brotli encoder and decoder (shared libraries)
 ii   libbsd0                      0.12.2-3                   amd64  utility functions from BSD systems - shared library
 ii   libbz2-1.0                   1.0.8-7                    amd64  high-quality block-sorting file compressor library - runtime
-ii   libc-bin                     2.43-8                     amd64  GNU C Library: Binaries
-ii   libc-gconv-modules-extra     2.43-8                     amd64  GNU C Library: Non-essential gconv modules
-ii   libc-l10n                    2.43-8                     all    GNU C Library: localization files
-ii   libc6                        2.43-8                     amd64  GNU C Library: Shared libraries
+ii   libc-bin                     2.43-9                     amd64  GNU C Library: Binaries
+ii   libc-gconv-modules-extra     2.43-9                     amd64  GNU C Library: Non-essential gconv modules
+ii   libc-l10n                    2.43-9                     all    GNU C Library: localization files
+ii   libc6                        2.43-9                     amd64  GNU C Library: Shared libraries
 ii   libcap-ng0                   0.9.6-1+b1                 amd64  alternate POSIX capabilities library
 ii   libcap2                      1:2.78-1+b2                amd64  POSIX 1003.1e capabilities (library)
 ii   libcbor0.10                  0.10.2-2.2                 amd64  library for parsing and generating CBOR (RFC 7049)
@@ -113,12 +113,12 @@ ii   libcrypt1                    1:4.5.2+20251210-1         amd64  libcrypt sha
 ii   libcurl4-gnutls              8.24.0~rc3-1               amd64  easy-to-use client-side URL transfer library (GnuTLS flavour)
 ii   libcurl4t64                  8.24.0~rc3-1               amd64  easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii   libdb5.3t64                  5.3.28+dfsg2-12            amd64  Berkeley v5.3 Database Libraries [runtime]
-ii   libdebconfclient0            0.283                      amd64  Debian Configuration Management System (C-implementation library)
+ii   libdebconfclient0            0.284                      amd64  Debian Configuration Management System (C-implementation library)
 ii   liberror-perl                0.17031-1                  all    Perl module for error/exception handling in an OO-ish way
 ii   libestr0                     0.1.11-2+b2                amd64  Helper functions for handling strings (lib)
 ii   libexpat1                    2.11.0-2                   amd64  XML parsing C library - runtime library
 ii   libfastjson4                 1.2609.0-1                 amd64  fast json library for C
-ii   libffi8                      3.8.2-1                    amd64  Foreign Function Interface library runtime
+ii   libffi8                      3.8.3-2                    amd64  Foreign Function Interface library runtime
 ii   libfido2-1                   1.17.0-2                   amd64  library for generating and verifying FIDO 2.0 objects
 ii   libgcc-s1                    16.2.0-8                   amd64  GCC support library
 ii   libgdbm-compat4t64           1.26-1+b2                  amd64  GNU dbm database routines (legacy support runtime version) 
@@ -168,7 +168,7 @@ ii   libsemanage2                 3.12-1                     amd64  SELinux poli
 ii   libsepol2                    3.12-1                     amd64  SELinux library for manipulating binary security policies
 ii   libslang2                    2.3.3-6                    amd64  S-Lang programming library - runtime version
 ii   libsmartcols1                2.42.4-1                   amd64  smart column output alignment library
-ii   libsqlite3-0                 3.54.1-2                   amd64  SQLite 3 shared library
+ii   libsqlite3-0                 3.55.0-1                   amd64  SQLite 3 shared library
 ii   libssh2-1t64                 1.11.1-6                   amd64  SSH2 client-side library
 ii   libssl3t64                   3.6.5-2                    amd64  Secure Sockets Layer toolkit - shared libraries
 ii   libstdc++6                   16.2.0-8                   amd64  GNU Standard C++ Library v3
@@ -187,7 +187,7 @@ ii   libxxhash0                   0.8.3-2+b2                 amd64  shared libra
 ii   libyaml-0-2                  0.2.7-1                    amd64  Fast YAML 1.1 parser and emitter library
 ii   libzstd1                     1.6.0+dfsg-0.4             amd64  fast lossless compression algorithm
 ii   localepurge                  0.7.3.11                   all    reclaim disk space by removing unneeded localizations
-ii   locales                      2.43-8                     all    GNU C Library: National Language (locale) data [support]
+ii   locales                      2.43-9                     all    GNU C Library: National Language (locale) data [support]
 ii   login                        1:4.16.0-2+really2.42.4-1  amd64  system login tools
 ii   login.defs                   1:4.20.4-1                 all    system user management configuration
 ii   lv                           4.51-10.1                  amd64  Powerful Multilingual File Viewer
