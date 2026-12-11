@@ -339,7 +339,7 @@
     "Architecture": "amd64",
     "Conflicts": "",
     "Breaks": "",
-    "Depends": "libcurl4t64 (= 8.24.0~rc3-1), libc6 (>= 2.34), zlib1g (>= 1:1.1.4)",
+    "Depends": "libcurl4t64 (= 8.24.0-1), libc6 (>= 2.34), zlib1g (>= 1:1.1.4)",
     "Enhances": "",
     "Essential": "no",
     "Installed-Size": "526",
@@ -353,7 +353,7 @@
     "Section": "web",
     "Status": "install ok installed",
     "Suggests": "",
-    "Version": "8.24.0~rc3-1",
+    "Version": "8.24.0-1",
     "binary:Package": "curl",
     "binary:Summary": "command line tool for transferring data with URL syntax",
     "db:Status-Abbrev": "ii ",
@@ -361,7 +361,7 @@
     "db:Status-Status": "installed",
     "db:Status-Eflag": "ok",
     "source:Package": "curl",
-    "source:Version": "8.24.0~rc3-1"
+    "source:Version": "8.24.0-1"
   },
   {
     "Architecture": "amd64",
@@ -1417,7 +1417,7 @@
     "Section": "libs",
     "Status": "install ok installed",
     "Suggests": "",
-    "Version": "8.24.0~rc3-1",
+    "Version": "8.24.0-1",
     "binary:Package": "libcurl4-gnutls:amd64",
     "binary:Summary": "easy-to-use client-side URL transfer library (GnuTLS flavour)",
     "db:Status-Abbrev": "ii ",
@@ -1425,12 +1425,12 @@
     "db:Status-Status": "installed",
     "db:Status-Eflag": "ok",
     "source:Package": "curl",
-    "source:Version": "8.24.0~rc3-1"
+    "source:Version": "8.24.0-1"
   },
   {
     "Architecture": "amd64",
     "Conflicts": "libcurl3",
-    "Breaks": "libcurl4 (<< 8.24.0~rc3-1)",
+    "Breaks": "libcurl4 (<< 8.24.0-1)",
     "Depends": "libnghttp3-9 (>= 1.11.0~), libngtcp2-16 (>= 1.24.0), libbrotli1 (>= 0.6.0), libc6 (>= 2.34), libgssapi-krb5-2 (>= 1.17), libidn2-0 (>= 2.0.0), libldap2 (>= 2.6.2), libnghttp2-14 (>= 1.50.0), libngtcp2-crypto-ossl0 (>= 1.24.0), libpsl5t64 (>= 0.16.0), libssh2-1t64 (>= 1.11.1), libssl3t64 (>= 3.5.0), libzstd1 (>= 1.5.5), zlib1g (>= 1:1.2.3.4)",
     "Enhances": "",
     "Essential": "no",
@@ -1439,13 +1439,13 @@
     "Package": "libcurl4t64",
     "Pre-Depends": "",
     "Priority": "optional",
-    "Provides": "libcurl4 (= 8.24.0~rc3-1)",
+    "Provides": "libcurl4 (= 8.24.0-1)",
     "Recommends": "ca-certificates",
     "Replace": "",
     "Section": "libs",
     "Status": "install ok installed",
     "Suggests": "",
-    "Version": "8.24.0~rc3-1",
+    "Version": "8.24.0-1",
     "binary:Package": "libcurl4t64:amd64",
     "binary:Summary": "easy-to-use client-side URL transfer library (OpenSSL flavour)",
     "db:Status-Abbrev": "ii ",
@@ -1453,7 +1453,7 @@
     "db:Status-Status": "installed",
     "db:Status-Eflag": "ok",
     "source:Package": "curl",
-    "source:Version": "8.24.0~rc3-1"
+    "source:Version": "8.24.0-1"
   },
   {
     "Architecture": "amd64",
@@ -1770,7 +1770,7 @@
     "Depends": "libc6 (>= 2.38)",
     "Enhances": "",
     "Essential": "no",
-    "Installed-Size": "878",
+    "Installed-Size": "881",
     "Origin": "",
     "Package": "libgmp10",
     "Pre-Depends": "",
@@ -1781,7 +1781,7 @@
     "Section": "libs",
     "Status": "install ok installed",
     "Suggests": "",
-    "Version": "2:6.3.0+dfsg-5+b2",
+    "Version": "2:6.3.0+dfsg-6",
     "binary:Package": "libgmp10:amd64",
     "binary:Summary": "Multiprecision arithmetic library",
     "db:Status-Abbrev": "ii ",
@@ -1789,7 +1789,7 @@
     "db:Status-Status": "installed",
     "db:Status-Eflag": "ok",
     "source:Package": "gmp",
-    "source:Version": "2:6.3.0+dfsg-5"
+    "source:Version": "2:6.3.0+dfsg-6"
   },
   {
     "Architecture": "amd64",
@@ -2722,7 +2722,7 @@
     "Depends": "libc6 (>= 2.38), libsystemd0",
     "Enhances": "",
     "Essential": "no",
-    "Installed-Size": "253",
+    "Installed-Size": "255",
     "Origin": "",
     "Package": "libproc2-1",
     "Pre-Depends": "",
@@ -2733,7 +2733,7 @@
     "Section": "libs",
     "Status": "install ok installed",
     "Suggests": "",
-    "Version": "2:4.0.7-1.1",
+    "Version": "2:4.0.8-1",
     "binary:Package": "libproc2-1:amd64",
     "binary:Summary": "library for accessing process information from /proc",
     "db:Status-Abbrev": "ii ",
@@ -2741,7 +2741,7 @@
     "db:Status-Status": "installed",
     "db:Status-Eflag": "ok",
     "source:Package": "procps",
-    "source:Version": "2:4.0.7-1.1"
+    "source:Version": "2:4.0.8-1"
   },
   {
     "Architecture": "amd64",
@@ -4119,10 +4119,10 @@
     "Architecture": "amd64",
     "Conflicts": "",
     "Breaks": "manpages-zh (<< 1.6.4.4~)",
-    "Depends": "libc6 (>= 2.38), libncursesw6 (>= 6.1), libproc2-1 (>= 2:4.0.7), libsystemd0 (>= 254), libtinfo6 (>= 6)",
+    "Depends": "libc6 (>= 2.38), libncursesw6 (>= 6.1), libproc2-1 (>= 2:4.0.8), libsystemd0 (>= 254), libtinfo6 (>= 6)",
     "Enhances": "",
     "Essential": "no",
-    "Installed-Size": "2692",
+    "Installed-Size": "2903",
     "Origin": "",
     "Package": "procps",
     "Pre-Depends": "",
@@ -4133,7 +4133,7 @@
     "Section": "admin",
     "Status": "install ok installed",
     "Suggests": "",
-    "Version": "2:4.0.7-1.1",
+    "Version": "2:4.0.8-1",
     "binary:Package": "procps",
     "binary:Summary": "/proc file system utilities",
     "db:Status-Abbrev": "ii ",
@@ -4141,7 +4141,7 @@
     "db:Status-Status": "installed",
     "db:Status-Eflag": "ok",
     "source:Package": "procps",
-    "source:Version": "2:4.0.7-1.1"
+    "source:Version": "2:4.0.8-1"
   },
   {
     "Architecture": "amd64",

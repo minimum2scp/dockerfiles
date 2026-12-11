@@ -72,7 +72,7 @@ ii   ca-certificates              20261130                   all    Common CA ce
 ii   coreutils                    9.12-0.3                   amd64  GNU core utilities
 ii   cron                         3.0pl1-214                 amd64  process scheduling daemon
 ii   cron-daemon-common           3.0pl1-214                 all    process scheduling daemon's configuration files
-ii   curl                         8.24.0~rc3-1               amd64  command line tool for transferring data with URL syntax
+ii   curl                         8.24.0-1                   amd64  command line tool for transferring data with URL syntax
 ii   dash                         0.5.12-13                  amd64  POSIX-compliant shell
 ii   debconf                      1.5.92                     all    Debian configuration management system
 ii   debian-archive-keyring       2025.1                     all    OpenPGP archive certificates of the Debian archive
@@ -110,8 +110,8 @@ ii   libcap2                      1:2.78-1+b2                amd64  POSIX 1003.1
 ii   libcbor0.10                  0.10.2-2.2                 amd64  library for parsing and generating CBOR (RFC 7049)
 ii   libcom-err2                  1.47.4-1+b3                amd64  common error description library
 ii   libcrypt1                    1:4.5.2+20251210-1         amd64  libcrypt shared library
-ii   libcurl4-gnutls              8.24.0~rc3-1               amd64  easy-to-use client-side URL transfer library (GnuTLS flavour)
-ii   libcurl4t64                  8.24.0~rc3-1               amd64  easy-to-use client-side URL transfer library (OpenSSL flavour)
+ii   libcurl4-gnutls              8.24.0-1                   amd64  easy-to-use client-side URL transfer library (GnuTLS flavour)
+ii   libcurl4t64                  8.24.0-1                   amd64  easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii   libdb5.3t64                  5.3.28+dfsg2-12            amd64  Berkeley v5.3 Database Libraries [runtime]
 ii   libdebconfclient0            0.284                      amd64  Debian Configuration Management System (C-implementation library)
 ii   liberror-perl                0.17031-1                  all    Perl module for error/exception handling in an OO-ish way
@@ -123,7 +123,7 @@ ii   libfido2-1                   1.17.0-2                   amd64  library for 
 ii   libgcc-s1                    16.2.0-8                   amd64  GCC support library
 ii   libgdbm-compat4t64           1.26-1+b2                  amd64  GNU dbm database routines (legacy support runtime version) 
 ii   libgdbm6t64                  1.26-1+b2                  amd64  GNU dbm database routines (runtime version) 
-ii   libgmp10                     2:6.3.0+dfsg-5+b2          amd64  Multiprecision arithmetic library
+ii   libgmp10                     2:6.3.0+dfsg-6             amd64  Multiprecision arithmetic library
 ii   libgnutls30t64               3.8.14-2                   amd64  GNU TLS library - main runtime library
 ii   libgssapi-krb5-2             1.22.3-1                   amd64  MIT Kerberos runtime libraries - krb5 GSS-API Mechanism
 ii   libhogweed6t64               3.10.2-1+b1                amd64  low level cryptographic library (public-key cryptos)
@@ -157,7 +157,7 @@ ii   libpcre2-8-0                 10.49-1                    amd64  New Perl Com
 ii   libperl5.44                  5.44.0-3                   amd64  shared Perl library
 ii   libpipeline1                 1.5.8-3                    amd64  Unix process pipeline manipulation library
 ii   libpopt0                     1.19+dfsg-3                amd64  lib for parsing cmdline parameters
-ii   libproc2-1                   2:4.0.7-1.1                amd64  library for accessing process information from /proc
+ii   libproc2-1                   2:4.0.8-1                  amd64  library for accessing process information from /proc
 ii   libpsl5t64                   0.23.3-1                   amd64  Library for Public Suffix List (shared libraries)
 ii   libsasl2-2                   2.1.28+dfsg1-13            amd64  Cyrus SASL - authentication abstraction library
 ii   libsasl2-modules-db          2.1.28+dfsg1-13            amd64  Cyrus SASL - pluggable authentication modules (DB)
@@ -207,7 +207,7 @@ ii   passwd                       1:4.20.4-1                 amd64  change and a
 ii   perl                         5.44.0-3                   amd64  Larry Wall's Practical Extraction and Report Language
 ii   perl-base                    5.44.0-3                   amd64  minimal Perl system
 ii   perl-modules-5.44            5.44.0-3                   all    Core Perl modules
-ii   procps                       2:4.0.7-1.1                amd64  /proc file system utilities
+ii   procps                       2:4.0.8-1                  amd64  /proc file system utilities
 ii   rsyslog                      8.2610.0-3                 amd64  reliable system and kernel logging daemon
 ii   runit-helper                 2.16.7                     all    dh-runit implementation detail
 ii   sed                          4.9-3                      amd64  GNU stream editor for filtering/transforming text
