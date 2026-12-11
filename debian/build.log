@@ -77,8 +77,8 @@ I: Retrieving libdebconfclient0 0.284
 I: Validating libdebconfclient0 0.284
 I: Retrieving libgcc-s1 16.2.0-8
 I: Validating libgcc-s1 16.2.0-8
-I: Retrieving libgmp10 2:6.3.0+dfsg-5+b2
-I: Validating libgmp10 2:6.3.0+dfsg-5+b2
+I: Retrieving libgmp10 2:6.3.0+dfsg-6
+I: Validating libgmp10 2:6.3.0+dfsg-6
 I: Retrieving libhogweed6t64 3.10.2-1+b1
 I: Validating libhogweed6t64 3.10.2-1+b1
 I: Retrieving libjson-c5 0.19+ds-1

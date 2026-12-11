@@ -53,7 +53,7 @@ ii   libcrypt1                 1:4.5.2+20251210-1         amd64  libcrypt shared
 ii   libdb5.3t64               5.3.28+dfsg2-12            amd64  Berkeley v5.3 Database Libraries [runtime]
 ii   libdebconfclient0         0.284                      amd64  Debian Configuration Management System (C-implementation library)
 ii   libgcc-s1                 16.2.0-8                   amd64  GCC support library
-ii   libgmp10                  2:6.3.0+dfsg-5+b2          amd64  Multiprecision arithmetic library
+ii   libgmp10                  2:6.3.0+dfsg-6             amd64  Multiprecision arithmetic library
 ii   libhogweed6t64            3.10.2-1+b1                amd64  low level cryptographic library (public-key cryptos)
 ii   libjson-c5                0.19+ds-1                  amd64  JSON manipulation library - shared library
 ii   liblz4-1                  1.11.1-2                   amd64  Fast LZ compression algorithm library - runtime

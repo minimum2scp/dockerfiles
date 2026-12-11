@@ -986,7 +986,7 @@
     "Depends": "libc6 (>= 2.38)",
     "Enhances": "",
     "Essential": "no",
-    "Installed-Size": "878",
+    "Installed-Size": "881",
     "Origin": "",
     "Package": "libgmp10",
     "Pre-Depends": "",
@@ -997,7 +997,7 @@
     "Section": "libs",
     "Status": "install ok installed",
     "Suggests": "",
-    "Version": "2:6.3.0+dfsg-5+b2",
+    "Version": "2:6.3.0+dfsg-6",
     "binary:Package": "libgmp10:amd64",
     "binary:Summary": "Multiprecision arithmetic library",
     "db:Status-Abbrev": "ii ",
@@ -1005,7 +1005,7 @@
     "db:Status-Status": "installed",
     "db:Status-Eflag": "ok",
     "source:Package": "gmp",
-    "source:Version": "2:6.3.0+dfsg-5"
+    "source:Version": "2:6.3.0+dfsg-6"
   },
   {
     "Architecture": "amd64",
