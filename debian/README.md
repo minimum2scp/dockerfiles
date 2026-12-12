@@ -74,9 +74,9 @@ ii   libsepol2                 3.12-1                     amd64  SELinux library
 ii   libsmartcols1             2.42.4-1                   amd64  smart column output alignment library
 ii   libssl3t64                3.6.5-2                    amd64  Secure Sockets Layer toolkit - shared libraries
 ii   libstdc++6                16.2.0-8                   amd64  GNU Standard C++ Library v3
-ii   libsystemd0               263~rc2-1                  amd64  systemd utility library
+ii   libsystemd0               263~rc3-1                  amd64  systemd utility library
 ii   libtinfo6                 6.6+20260608-2             amd64  shared low-level terminfo library for terminal handling
-ii   libudev1                  263~rc2-1                  amd64  libudev shared library
+ii   libudev1                  263~rc3-1                  amd64  libudev shared library
 ii   libuuid1                  2.42.4-1                   amd64  Universally Unique ID library
 ii   libxxhash0                0.8.3-2+b2                 amd64  shared library for xxhash
 ii   libzstd1                  1.6.0+dfsg-0.4             amd64  fast lossless compression algorithm
