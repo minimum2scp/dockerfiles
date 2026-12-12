@@ -172,13 +172,13 @@ ii   libsqlite3-0                 3.55.0-1                   amd64  SQLite 3 sha
 ii   libssh2-1t64                 1.11.1-6                   amd64  SSH2 client-side library
 ii   libssl3t64                   3.6.5-2                    amd64  Secure Sockets Layer toolkit - shared libraries
 ii   libstdc++6                   16.2.0-8                   amd64  GNU Standard C++ Library v3
-ii   libsystemd0                  263~rc2-1                  amd64  systemd utility library
+ii   libsystemd0                  263~rc3-1                  amd64  systemd utility library
 ii   libtasn1-6                   4.21.0-2+b1                amd64  Manage ASN.1 structures (runtime)
 ii   libtext-charwidth-perl       0.04-12+b2                 amd64  get display widths of characters on the terminal
 ii   libtext-wrapi18n-perl        0.06-11                    all    internationalized substitute of Text::Wrap
 ii   libtinfo6                    6.6+20260608-2             amd64  shared low-level terminfo library for terminal handling
 ii   libuchardet0                 0.0.8-2+b2                 amd64  universal charset detection library - shared library
-ii   libudev1                     263~rc2-1                  amd64  libudev shared library
+ii   libudev1                     263~rc3-1                  amd64  libudev shared library
 ii   libunistring5                1.4.2-1                    amd64  Unicode string library for C
 ii   libuuid1                     2.42.4-1                   amd64  Universally Unique ID library
 ii   libwrap0                     7.6.q-37                   amd64  Wietse Venema's TCP wrappers library
@@ -208,14 +208,14 @@ ii   perl                         5.44.0-3                   amd64  Larry Wall's
 ii   perl-base                    5.44.0-3                   amd64  minimal Perl system
 ii   perl-modules-5.44            5.44.0-3                   all    Core Perl modules
 ii   procps                       2:4.0.8-1                  amd64  /proc file system utilities
-ii   rsyslog                      8.2610.0-3                 amd64  reliable system and kernel logging daemon
+ii   rsyslog                      8.2612.1-1                 amd64  reliable system and kernel logging daemon
 ii   runit-helper                 2.16.7                     all    dh-runit implementation detail
 ii   sed                          4.9-3                      amd64  GNU stream editor for filtering/transforming text
 ii   sensible-utils               0.0.26                     all    Utilities for sensible alternative selection
 ii   sqv                          1.5.0-1                    amd64  OpenPGP signature verification program from Sequoia
 ii   startpar                     0.67-1                     amd64  run processes in parallel and multiplex their output
 ii   sudo                         1.9.17p2-12                amd64  Provide limited super user privileges to specific users
-ii   systemd-standalone-sysusers  263~rc2-1                  amd64  standalone sysusers binary for use in non-systemd systems
+ii   systemd-standalone-sysusers  263~rc3-1                  amd64  standalone sysusers binary for use in non-systemd systems
 ii   sysv-rc                      3.18-2                     all    System-V-like runlevel change mechanism
 ii   sysvinit-core                3.18-2                     amd64  System-V-like init
 ii   sysvinit-utils               3.18-2                     amd64  System-V-like utilities
@@ -229,7 +229,7 @@ ii   vim-common                   2:9.2.1479-1               all    Vi IMproved 
 ii   vim-tiny                     2:9.2.1479-1               amd64  Vi IMproved - enhanced vi editor - compact version
 ii   whiptail                     0.52.25-2+b2               amd64  Displays user-friendly dialog boxes from shell scripts
 ii   zlib1g                       1:1.3.dfsg+really1.3.2-4   amd64  compression library - runtime
-ii   zsh                          5.9.2-1+b2                 amd64  shell with lots of features
-ii   zsh-common                   5.9.2-1                    all    architecture independent files for Zsh
+ii   zsh                          5.9.2-2                    amd64  shell with lots of features
+ii   zsh-common                   5.9.2-2                    all    architecture independent files for Zsh
 ii   zstd                         1.6.0+dfsg-0.4             amd64  fast lossless compression algorithm -- CLI tool
 ```
