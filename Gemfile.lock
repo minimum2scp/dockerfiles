@@ -8,7 +8,7 @@ GEM
       base64
       excon (>= 0.64.0)
     excon (1.13.0)
-    io-console (0.9.5)
+    io-console (0.9.6)
     logger (1.7.0)
     method_source (1.1.0)
     multi_json (1.21.2)
@@ -77,7 +77,7 @@ CHECKSUMS
   diff-lcs (1.6.2) sha256=9ae0d2cba7d4df3075fe8cd8602a8604993efc0dfa934cff568969efb1909962
   docker-api (2.5.0) sha256=9d3b6646d50698156e5514fdba6c108054e1cc9d48bbef22415f9ab83af3e376
   excon (1.13.0) sha256=2f0d99765043659672290d677a1c6fa389599c9e702dd325f44cd8baef7e68b7
-  io-console (0.9.5) sha256=83dd9bbf4c4680416629245b39cd4212eb5f4d9a4ea91804870c1f6b846414d5
+  io-console (0.9.6) sha256=1df4aee1622ab6666cd0a5ae5ad9ccc77bddd32d6c3a325fa452011ef1e4b9c1
   logger (1.7.0) sha256=196edec7cc44b66cfb40f9755ce11b392f21f7967696af15d274dde7edff0203
   method_source (1.1.0) sha256=181301c9c45b731b4769bc81e8860e72f9161ad7d66dd99103c9ab84f560f5c5
   multi_json (1.21.2) sha256=245531eaf54bdba57aba515ff08b4503505c5e09911daa89c5a561e2f85bea8e
