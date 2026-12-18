@@ -44,9 +44,9 @@ ii   libaudit1                 1:4.2.2-1                  amd64  Dynamic library
 ii   libblkid1                 2.42.4-1                   amd64  block device ID library
 ii   libbsd0                   0.12.2-3                   amd64  utility functions from BSD systems - shared library
 ii   libbz2-1.0                1.0.8-7                    amd64  high-quality block-sorting file compressor library - runtime
-ii   libc-bin                  2.43-10                    amd64  GNU C Library: Binaries
-ii   libc-gconv-modules-extra  2.43-10                    amd64  GNU C Library: Non-essential gconv modules
-ii   libc6                     2.43-10                    amd64  GNU C Library: Shared libraries
+ii   libc-bin                  2.44-6                     amd64  GNU C Library: Binaries
+ii   libc-gconv-modules-extra  2.44-6                     amd64  GNU C Library: Non-essential gconv modules
+ii   libc6                     2.44-6                     amd64  GNU C Library: Shared libraries
 ii   libcap-ng0                0.9.6-1+b1                 amd64  alternate POSIX capabilities library
 ii   libcap2                   1:2.78-1+b2                amd64  POSIX 1003.1e capabilities (library)
 ii   libcrypt1                 1:4.5.2+20251210-1         amd64  libcrypt shared library
@@ -60,12 +60,14 @@ ii   liblz4-1                  1.11.1-2                   amd64  Fast LZ compres
 ii   liblzma5                  5.8.5-2                    amd64  XZ-format compression library
 ii   libmd0                    1.3.0-1                    amd64  message digest functions from BSD systems - shared library
 ii   libmount1                 2.42.4-1                   amd64  device mounting library
+ii   libncursesw6              6.6+20260608-2             amd64  shared libraries for terminal handling (wide character support)
 ii   libnettle8t64             3.10.2-1+b1                amd64  low level cryptographic library (symmetric and one-way cryptos)
 ii   libpam-modules            1.7.0-8                    amd64  Pluggable Authentication Modules for PAM
 ii   libpam-modules-bin        1.7.0-8                    amd64  Pluggable Authentication Modules for PAM - helper binaries
 ii   libpam-runtime            1.7.0-8                    all    Runtime support for the PAM library
 ii   libpam0g                  1.7.0-8                    amd64  Pluggable Authentication Modules library
 ii   libpcre2-8-0              10.49-1                    amd64  New Perl Compatible Regular Expression Library- 8 bit runtime files
+ii   libproc2-1                2:4.0.8-1.1                amd64  library for accessing process information from /proc
 ii   libseccomp2               2.6.2-2                    amd64  high level interface to Linux seccomp filter
 ii   libselinux1               3.12-1                     amd64  SELinux runtime shared libraries
 ii   libsemanage-common        3.12-1                     all    Common files for SELinux policy management libraries
@@ -74,9 +76,9 @@ ii   libsepol2                 3.12-1                     amd64  SELinux library
 ii   libsmartcols1             2.42.4-1                   amd64  smart column output alignment library
 ii   libssl3t64                3.6.5-2                    amd64  Secure Sockets Layer toolkit - shared libraries
 ii   libstdc++6                17-20261212-2              amd64  GNU Standard C++ Library v3
-ii   libsystemd0               263~rc3-1                  amd64  systemd utility library
+ii   libsystemd0               263-1                      amd64  systemd utility library
 ii   libtinfo6                 6.6+20260608-2             amd64  shared low-level terminfo library for terminal handling
-ii   libudev1                  263~rc3-1                  amd64  libudev shared library
+ii   libudev1                  263-1                      amd64  libudev shared library
 ii   libuuid1                  2.42.4-1                   amd64  Universally Unique ID library
 ii   libxxhash0                0.8.3-2+b2                 amd64  shared library for xxhash
 ii   libzstd1                  1.6.0+dfsg-1               amd64  fast lossless compression algorithm
@@ -89,9 +91,10 @@ ii   ncurses-bin               6.6+20260608-2             amd64  terminal-relate
 ii   openssl-provider-legacy   3.6.5-2                    amd64  Secure Sockets Layer toolkit - cryptographic utility
 ii   passwd                    1:4.20.5-1                 amd64  change and administer password and group data
 ii   perl-base                 5.44.0-3                   amd64  minimal Perl system
+ii   procps                    2:4.0.8-1.1                amd64  /proc file system utilities
 ii   sed                       4.9-3                      amd64  GNU stream editor for filtering/transforming text
 ii   sqv                       1.5.0-1                    amd64  OpenPGP signature verification program from Sequoia
-ii   sysvinit-utils            3.18-2                     amd64  System-V-like utilities
+ii   sysvinit-utils            3.18-2.1                   amd64  System-V-like utilities
 ii   tar                       1.35+dfsg-7                amd64  GNU version of the tar archiving utility
 ii   tzdata                    2026f-1                    all    time zone and daylight-saving time data
 ii   util-linux                2.42.4-1                   amd64  miscellaneous system utilities
