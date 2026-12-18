@@ -89,7 +89,7 @@ ii   groff-base                   1.25.0-3                   amd64  GNU troff te
 ii   gzip                         1.14-1                     amd64  GNU compression utilities
 ii   hostname                     3.25                       amd64  utility to set/show the host name or domain name
 ii   init-system-helpers          1.69+nmu3                  all    helper tools for all init systems
-ii   initscripts                  3.18-2                     all    scripts for initializing and shutting down the system
+ii   initscripts                  3.18-2.1                   all    scripts for initializing and shutting down the system
 ii   insserv                      1.27.0-1                   amd64  boot sequence organizer using LSB init.d script dependency information
 ii   libacl1                      2.4.0-1                    amd64  access control list - shared library
 ii   libapparmor1                 5.0.2-8                    amd64  changehat AppArmor library
@@ -101,10 +101,10 @@ ii   libblkid1                    2.42.4-1                   amd64  block device
 ii   libbrotli1                   1.2.1-1                    amd64  library implementing brotli encoder and decoder (shared libraries)
 ii   libbsd0                      0.12.2-3                   amd64  utility functions from BSD systems - shared library
 ii   libbz2-1.0                   1.0.8-7                    amd64  high-quality block-sorting file compressor library - runtime
-ii   libc-bin                     2.43-10                    amd64  GNU C Library: Binaries
-ii   libc-gconv-modules-extra     2.43-10                    amd64  GNU C Library: Non-essential gconv modules
-ii   libc-l10n                    2.43-10                    all    GNU C Library: localization files
-ii   libc6                        2.43-10                    amd64  GNU C Library: Shared libraries
+ii   libc-bin                     2.44-6                     amd64  GNU C Library: Binaries
+ii   libc-gconv-modules-extra     2.44-6                     amd64  GNU C Library: Non-essential gconv modules
+ii   libc-l10n                    2.44-6                     all    GNU C Library: localization files
+ii   libc6                        2.44-6                     amd64  GNU C Library: Shared libraries
 ii   libcap-ng0                   0.9.6-1+b1                 amd64  alternate POSIX capabilities library
 ii   libcap2                      1:2.78-1+b2                amd64  POSIX 1003.1e capabilities (library)
 ii   libcbor0.10                  0.10.2-2.2                 amd64  library for parsing and generating CBOR (RFC 7049)
@@ -157,7 +157,7 @@ ii   libpcre2-8-0                 10.49-1                    amd64  New Perl Com
 ii   libperl5.44                  5.44.0-3                   amd64  shared Perl library
 ii   libpipeline1                 1.5.8-3                    amd64  Unix process pipeline manipulation library
 ii   libpopt0                     1.19+dfsg-3                amd64  lib for parsing cmdline parameters
-ii   libproc2-1                   2:4.0.8-1                  amd64  library for accessing process information from /proc
+ii   libproc2-1                   2:4.0.8-1.1                amd64  library for accessing process information from /proc
 ii   libpsl5t64                   0.23.3-1                   amd64  Library for Public Suffix List (shared libraries)
 ii   libsasl2-2                   2.1.28+dfsg1-13            amd64  Cyrus SASL - authentication abstraction library
 ii   libsasl2-modules-db          2.1.28+dfsg1-13            amd64  Cyrus SASL - pluggable authentication modules (DB)
@@ -172,13 +172,13 @@ ii   libsqlite3-0                 3.55.0-1                   amd64  SQLite 3 sha
 ii   libssh2-1t64                 1.11.1-6                   amd64  SSH2 client-side library
 ii   libssl3t64                   3.6.5-2                    amd64  Secure Sockets Layer toolkit - shared libraries
 ii   libstdc++6                   17-20261212-2              amd64  GNU Standard C++ Library v3
-ii   libsystemd0                  263~rc3-1                  amd64  systemd utility library
+ii   libsystemd0                  263-1                      amd64  systemd utility library
 ii   libtasn1-6                   4.21.0-2+b1                amd64  Manage ASN.1 structures (runtime)
 ii   libtext-charwidth-perl       0.04-12+b2                 amd64  get display widths of characters on the terminal
 ii   libtext-wrapi18n-perl        0.06-11                    all    internationalized substitute of Text::Wrap
 ii   libtinfo6                    6.6+20260608-2             amd64  shared low-level terminfo library for terminal handling
 ii   libuchardet0                 0.0.8-2+b2                 amd64  universal charset detection library - shared library
-ii   libudev1                     263~rc3-1                  amd64  libudev shared library
+ii   libudev1                     263-1                      amd64  libudev shared library
 ii   libunistring5                1.4.2-1                    amd64  Unicode string library for C
 ii   libuuid1                     2.42.4-1                   amd64  Universally Unique ID library
 ii   libwrap0                     7.6.q-37                   amd64  Wietse Venema's TCP wrappers library
@@ -187,7 +187,7 @@ ii   libxxhash0                   0.8.3-2+b2                 amd64  shared libra
 ii   libyaml-0-2                  0.2.7-1                    amd64  Fast YAML 1.1 parser and emitter library
 ii   libzstd1                     1.6.0+dfsg-1               amd64  fast lossless compression algorithm
 ii   localepurge                  0.7.3.11                   all    reclaim disk space by removing unneeded localizations
-ii   locales                      2.43-10                    all    GNU C Library: National Language (locale) data [support]
+ii   locales                      2.44-6                     all    GNU C Library: National Language (locale) data [support]
 ii   login                        1:4.16.0-2+really2.42.4-1  amd64  system login tools
 ii   login.defs                   1:4.20.5-1                 all    system user management configuration
 ii   lv                           4.51-10.1                  amd64  Powerful Multilingual File Viewer
@@ -207,7 +207,7 @@ ii   passwd                       1:4.20.5-1                 amd64  change and a
 ii   perl                         5.44.0-3                   amd64  Larry Wall's Practical Extraction and Report Language
 ii   perl-base                    5.44.0-3                   amd64  minimal Perl system
 ii   perl-modules-5.44            5.44.0-3                   all    Core Perl modules
-ii   procps                       2:4.0.8-1                  amd64  /proc file system utilities
+ii   procps                       2:4.0.8-1.1                amd64  /proc file system utilities
 ii   rsyslog                      8.2612.1-1                 amd64  reliable system and kernel logging daemon
 ii   runit-helper                 2.16.7                     all    dh-runit implementation detail
 ii   sed                          4.9-3                      amd64  GNU stream editor for filtering/transforming text
@@ -215,10 +215,10 @@ ii   sensible-utils               0.0.26                     all    Utilities fo
 ii   sqv                          1.5.0-1                    amd64  OpenPGP signature verification program from Sequoia
 ii   startpar                     0.67-1                     amd64  run processes in parallel and multiplex their output
 ii   sudo                         1.9.17p2-12                amd64  Provide limited super user privileges to specific users
-ii   systemd-standalone-sysusers  263~rc3-1                  amd64  standalone sysusers binary for use in non-systemd systems
-ii   sysv-rc                      3.18-2                     all    System-V-like runlevel change mechanism
-ii   sysvinit-core                3.18-2                     amd64  System-V-like init
-ii   sysvinit-utils               3.18-2                     amd64  System-V-like utilities
+ii   systemd-standalone-sysusers  263-1                      amd64  standalone sysusers binary for use in non-systemd systems
+ii   sysv-rc                      3.18-2.1                   all    System-V-like runlevel change mechanism
+ii   sysvinit-core                3.18-2.1                   amd64  System-V-like init
+ii   sysvinit-utils               3.18-2.1                   amd64  System-V-like utilities
 ii   tar                          1.35+dfsg-7                amd64  GNU version of the tar archiving utility
 ii   tree                         2.3.2-1                    amd64  displays an indented directory tree, in color
 ii   tzdata                       2026f-1                    all    time zone and daylight-saving time data
