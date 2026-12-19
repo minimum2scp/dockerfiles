@@ -186,7 +186,7 @@ ii   libxxhash0               0.8.1-1                         amd64  shared libr
 ii   libzstd1                 1.5.4+dfsg2-5+deb12u1           amd64  fast lossless compression algorithm
 ii   localepurge              0.7.3.10                        all    reclaim disk space by removing unneeded localizations
 ii   locales                  2.36-9+deb12u15                 all    GNU C Library: National Language (locale) data [support]
-ii   login                    1:4.13+dfsg1-1+deb12u2          amd64  system login tools
+ii   login                    1:4.13.1+dfsg1-0+deb12u1        amd64  system login tools
 ii   logsave                  1.47.0-2+b2                     amd64  save the output of a command in a log file
 ii   lv                       4.51-9                          amd64  Powerful Multilingual File Viewer
 ii   man-db                   2.11.2-2                        amd64  tools for reading manual pages
@@ -200,7 +200,7 @@ ii   openssh-server           1:9.2p1-2+deb12u10              amd64  secure shel
 ii   openssh-sftp-server      1:9.2p1-2+deb12u10              amd64  secure shell (SSH) sftp server module, for SFTP access from remote machines
 ii   openssl                  3.0.22-1~deb12u2                amd64  Secure Sockets Layer toolkit - cryptographic utility
 ii   orphan-sysvinit-scripts  0.14                            all    Orphaned System-V-like init scripts
-ii   passwd                   1:4.13+dfsg1-1+deb12u2          amd64  change and administer password and group data
+ii   passwd                   1:4.13.1+dfsg1-0+deb12u1        amd64  change and administer password and group data
 ii   perl                     5.36.0-7+deb12u4                amd64  Larry Wall's Practical Extraction and Report Language
 ii   perl-base                5.36.0-7+deb12u4                amd64  minimal Perl system
 ii   perl-modules-5.36        5.36.0-7+deb12u4                all    Core Perl modules
