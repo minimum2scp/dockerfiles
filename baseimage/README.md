@@ -114,7 +114,7 @@ ii   libcurl4-gnutls              8.24.0-1                   amd64  easy-to-use 
 ii   libcurl4t64                  8.24.0-1                   amd64  easy-to-use client-side URL transfer library (OpenSSL flavour)
 ii   libdb5.3t64                  5.3.28+dfsg2-12            amd64  Berkeley v5.3 Database Libraries [runtime]
 ii   libdebconfclient0            0.284                      amd64  Debian Configuration Management System (C-implementation library)
-ii   liberror-perl                0.17031-1                  all    Perl module for error/exception handling in an OO-ish way
+ii   liberror-perl                0.17032-1                  all    Perl module for error/exception handling in an OO-ish way
 ii   libestr0                     0.1.11-2+b2                amd64  Helper functions for handling strings (lib)
 ii   libexpat1                    2.11.0-2                   amd64  XML parsing C library - runtime library
 ii   libfastjson4                 1.2609.0-1                 amd64  fast json library for C
@@ -133,7 +133,7 @@ ii   libk5crypto3                 1.22.3-1                   amd64  MIT Kerberos
 ii   libkeyutils1                 1.6.3-6+b2                 amd64  Linux Key Management Utilities (library)
 ii   libkrb5-3                    1.22.3-1                   amd64  MIT Kerberos runtime libraries
 ii   libkrb5support0              1.22.3-1                   amd64  MIT Kerberos runtime libraries - Support library
-ii   libldap2                     2.6.14+dfsg-2+b1           amd64  OpenLDAP libraries
+ii   libldap2                     2.6.16+dfsg-1              amd64  OpenLDAP libraries
 ii   liblmdb0                     0.9.35-1                   amd64  Lightning Memory-Mapped Database shared library
 ii   liblognorm5                  2.1.1-1                    amd64  log normalizing library
 ii   liblz4-1                     1.11.1-2                   amd64  Fast LZ compression algorithm library - runtime
@@ -214,7 +214,7 @@ ii   sed                          4.9-3                      amd64  GNU stream e
 ii   sensible-utils               0.0.26                     all    Utilities for sensible alternative selection
 ii   sqv                          1.5.0-1                    amd64  OpenPGP signature verification program from Sequoia
 ii   startpar                     0.67-1                     amd64  run processes in parallel and multiplex their output
-ii   sudo                         1.9.17p2-12                amd64  Provide limited super user privileges to specific users
+ii   sudo                         1.9.17p2-13                amd64  Provide limited super user privileges to specific users
 ii   systemd-standalone-sysusers  263-1                      amd64  standalone sysusers binary for use in non-systemd systems
 ii   sysv-rc                      3.18-2.1                   all    System-V-like runlevel change mechanism
 ii   sysvinit-core                3.18-2.1                   amd64  System-V-like init
@@ -225,8 +225,8 @@ ii   tzdata                       2026f-1                    all    time zone an
 ii   ucf                          3.0056                     all    Update Configuration File(s): preserve user changes to config files
 ii   unzip                        6.0-32                     amd64  De-archiver for .zip files
 ii   util-linux                   2.42.4-1                   amd64  miscellaneous system utilities
-ii   vim-common                   2:9.2.1479-1               all    Vi IMproved - Common files
-ii   vim-tiny                     2:9.2.1479-1               amd64  Vi IMproved - enhanced vi editor - compact version
+ii   vim-common                   2:9.2.1479-2               all    Vi IMproved - Common files
+ii   vim-tiny                     2:9.2.1479-2               amd64  Vi IMproved - enhanced vi editor - compact version
 ii   whiptail                     0.52.25-2+b2               amd64  Displays user-friendly dialog boxes from shell scripts
 ii   zlib1g                       1:1.3.dfsg+really1.3.2-4   amd64  compression library - runtime
 ii   zsh                          5.9.2-2                    amd64  shell with lots of features
