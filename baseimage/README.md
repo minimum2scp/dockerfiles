@@ -76,7 +76,7 @@ ii   curl                         8.24.0-1                   amd64  command line
 ii   dash                         0.5.12-13                  amd64  POSIX-compliant shell
 ii   debconf                      1.5.92                     all    Debian configuration management system
 ii   debian-archive-keyring       2025.1                     all    OpenPGP archive certificates of the Debian archive
-ii   debianutils                  5.24                       amd64  Miscellaneous utilities specific to Debian
+ii   debianutils                  5.25                       amd64  Miscellaneous utilities specific to Debian
 ii   diffutils                    1:3.12-1                   amd64  File comparison utilities
 ii   dpkg                         1.23.12                    amd64  Debian package management system
 ii   etckeeper                    1.18.23-2.1                all    store /etc in git, mercurial, brz or darcs
@@ -105,7 +105,7 @@ ii   libc-bin                     2.44-6                     amd64  GNU C Librar
 ii   libc-gconv-modules-extra     2.44-6                     amd64  GNU C Library: Non-essential gconv modules
 ii   libc-l10n                    2.44-6                     all    GNU C Library: localization files
 ii   libc6                        2.44-6                     amd64  GNU C Library: Shared libraries
-ii   libcap-ng0                   0.9.6-1+b1                 amd64  alternate POSIX capabilities library
+ii   libcap-ng0                   1.0-1                      amd64  alternate POSIX capabilities library
 ii   libcap2                      1:2.78-1+b2                amd64  POSIX 1003.1e capabilities (library)
 ii   libcbor0.10                  0.10.2-2.2                 amd64  library for parsing and generating CBOR (RFC 7049)
 ii   libcom-err2                  1.47.4-1+b3                amd64  common error description library
