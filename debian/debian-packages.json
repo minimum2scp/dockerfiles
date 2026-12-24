@@ -90,7 +90,7 @@
     "Depends": "base-files (>= 2.1.12), debianutils (>= 5.6-0.1)",
     "Enhances": "",
     "Essential": "yes",
-    "Installed-Size": "7309",
+    "Installed-Size": "7313",
     "Origin": "",
     "Package": "bash",
     "Pre-Depends": "libc6 (>= 2.38), libtinfo6 (>= 6)",
@@ -101,7 +101,7 @@
     "Section": "shells",
     "Status": "install ok installed",
     "Suggests": "bash-doc",
-    "Version": "5.3-4+b1",
+    "Version": "5.3-4+b2",
     "binary:Package": "bash",
     "binary:Summary": "GNU Bourne Again SHell",
     "db:Status-Abbrev": "ii ",
@@ -829,7 +829,7 @@
     "Section": "libs",
     "Status": "install ok installed",
     "Suggests": "",
-    "Version": "1.0-1",
+    "Version": "1.0-3",
     "binary:Package": "libcap-ng0:amd64",
     "binary:Summary": "alternate POSIX capabilities library",
     "db:Status-Abbrev": "ii ",
@@ -837,7 +837,7 @@
     "db:Status-Status": "installed",
     "db:Status-Eflag": "ok",
     "source:Package": "libcap-ng",
-    "source:Version": "1.0-1"
+    "source:Version": "1.0-3"
   },
   {
     "Architecture": "amd64",
@@ -857,7 +857,7 @@
     "Section": "libs",
     "Status": "install ok installed",
     "Suggests": "",
-    "Version": "1:2.78-1+b2",
+    "Version": "1:2.78-1+b3",
     "binary:Package": "libcap2:amd64",
     "binary:Summary": "POSIX 1003.1e capabilities (library)",
     "db:Status-Abbrev": "ii ",
@@ -1378,7 +1378,7 @@
     "Depends": "libc6 (>= 2.38), libsystemd0",
     "Enhances": "",
     "Essential": "no",
-    "Installed-Size": "255",
+    "Installed-Size": "259",
     "Origin": "",
     "Package": "libproc2-1",
     "Pre-Depends": "",
@@ -1389,7 +1389,7 @@
     "Section": "libs",
     "Status": "install ok installed",
     "Suggests": "",
-    "Version": "2:4.0.8-1.1",
+    "Version": "2:4.0.8-2",
     "binary:Package": "libproc2-1:amd64",
     "binary:Summary": "library for accessing process information from /proc",
     "db:Status-Abbrev": "ii ",
@@ -1397,7 +1397,7 @@
     "db:Status-Status": "installed",
     "db:Status-Eflag": "ok",
     "source:Package": "procps",
-    "source:Version": "2:4.0.8-1.1"
+    "source:Version": "2:4.0.8-2"
   },
   {
     "Architecture": "amd64",
@@ -2050,7 +2050,7 @@
     "Depends": "libc6 (>= 2.38), libncursesw6 (>= 6.1), libproc2-1 (>= 2:4.0.8), libsystemd0 (>= 254), libtinfo6 (>= 6)",
     "Enhances": "",
     "Essential": "no",
-    "Installed-Size": "2928",
+    "Installed-Size": "2937",
     "Origin": "",
     "Package": "procps",
     "Pre-Depends": "",
@@ -2061,7 +2061,7 @@
     "Section": "admin",
     "Status": "install ok installed",
     "Suggests": "",
-    "Version": "2:4.0.8-1.1",
+    "Version": "2:4.0.8-2",
     "binary:Package": "procps",
     "binary:Summary": "/proc file system utilities",
     "db:Status-Abbrev": "ii ",
@@ -2069,7 +2069,7 @@
     "db:Status-Status": "installed",
     "db:Status-Eflag": "ok",
     "source:Package": "procps",
-    "source:Version": "2:4.0.8-1.1"
+    "source:Version": "2:4.0.8-2"
   },
   {
     "Architecture": "amd64",
@@ -2145,7 +2145,7 @@
     "Section": "admin",
     "Status": "install ok installed",
     "Suggests": "",
-    "Version": "3.18-2.1",
+    "Version": "3.18-3",
     "binary:Package": "sysvinit-utils",
     "binary:Summary": "System-V-like utilities",
     "db:Status-Abbrev": "ii ",
@@ -2153,7 +2153,7 @@
     "db:Status-Status": "installed",
     "db:Status-Eflag": "ok",
     "source:Package": "sysvinit",
-    "source:Version": "3.18-2.1"
+    "source:Version": "3.18-3"
   },
   {
     "Architecture": "amd64",
