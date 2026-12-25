@@ -212,7 +212,7 @@ ii   sed                          4.9-2+deb13u1                      amd64  GNU 
 ii   sensible-utils               0.0.25                             all    Utilities for sensible alternative selection
 ii   sqv                          1.3.0-3+b2                         amd64  OpenPGP signature verification program from Sequoia
 ii   startpar                     0.66-1                             amd64  run processes in parallel and multiplex their output
-ii   sudo                         1.9.16p2-3+deb13u8                 amd64  Provide limited super user privileges to specific users
+ii   sudo                         1.9.16p2-3+deb13u9                 amd64  Provide limited super user privileges to specific users
 ii   systemd-standalone-sysusers  257.13-1~deb13u1                   amd64  standalone sysusers binary for use in non-systemd systems
 ii   sysv-rc                      3.14-4                             all    System-V-like runlevel change mechanism
 ii   sysvinit-core                3.14-4                             amd64  System-V-like init
