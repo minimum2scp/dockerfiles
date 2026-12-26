@@ -91,7 +91,7 @@ ii   hostname                     3.25                       amd64  utility to s
 ii   init-system-helpers          1.69+nmu3                  all    helper tools for all init systems
 ii   initscripts                  3.18-3                     all    scripts for initializing and shutting down the system
 ii   insserv                      1.27.0-1                   amd64  boot sequence organizer using LSB init.d script dependency information
-ii   libacl1                      2.4.0-1                    amd64  access control list - shared library
+ii   libacl1                      2.4.0-2                    amd64  access control list - shared library
 ii   libapparmor1                 5.0.2-8                    amd64  changehat AppArmor library
 ii   libapt-pkg7.0                3.3.9                      amd64  package management runtime library
 ii   libattr1                     1:2.6.0-1                  amd64  filesystem extended attributes handling - shared library
@@ -101,10 +101,10 @@ ii   libblkid1                    2.42.4-1                   amd64  block device
 ii   libbrotli1                   1.2.1-1                    amd64  library implementing brotli encoder and decoder (shared libraries)
 ii   libbsd0                      0.12.2-3                   amd64  utility functions from BSD systems - shared library
 ii   libbz2-1.0                   1.0.8-7                    amd64  high-quality block-sorting file compressor library - runtime
-ii   libc-bin                     2.44-6                     amd64  GNU C Library: Binaries
-ii   libc-gconv-modules-extra     2.44-6                     amd64  GNU C Library: Non-essential gconv modules
-ii   libc-l10n                    2.44-6                     all    GNU C Library: localization files
-ii   libc6                        2.44-6                     amd64  GNU C Library: Shared libraries
+ii   libc-bin                     2.44-7                     amd64  GNU C Library: Binaries
+ii   libc-gconv-modules-extra     2.44-7                     amd64  GNU C Library: Non-essential gconv modules
+ii   libc-l10n                    2.44-7                     all    GNU C Library: localization files
+ii   libc6                        2.44-7                     amd64  GNU C Library: Shared libraries
 ii   libcap-ng0                   1.0-3                      amd64  alternate POSIX capabilities library
 ii   libcap2                      1:2.78-1+b3                amd64  POSIX 1003.1e capabilities (library)
 ii   libcbor0.10                  0.10.2-2.2                 amd64  library for parsing and generating CBOR (RFC 7049)
@@ -187,7 +187,7 @@ ii   libxxhash0                   0.8.3-2+b2                 amd64  shared libra
 ii   libyaml-0-2                  0.2.7-1                    amd64  Fast YAML 1.1 parser and emitter library
 ii   libzstd1                     1.6.0+dfsg-1               amd64  fast lossless compression algorithm
 ii   localepurge                  0.7.3.11                   all    reclaim disk space by removing unneeded localizations
-ii   locales                      2.44-6                     all    GNU C Library: National Language (locale) data [support]
+ii   locales                      2.44-7                     all    GNU C Library: National Language (locale) data [support]
 ii   login                        1:4.16.0-2+really2.42.4-1  amd64  system login tools
 ii   login.defs                   1:4.20.5-1                 all    system user management configuration
 ii   lv                           4.51-10.1                  amd64  Powerful Multilingual File Viewer
@@ -214,7 +214,7 @@ ii   sed                          4.9-3                      amd64  GNU stream e
 ii   sensible-utils               0.0.26                     all    Utilities for sensible alternative selection
 ii   sqv                          1.5.0-1                    amd64  OpenPGP signature verification program from Sequoia
 ii   startpar                     0.67-1                     amd64  run processes in parallel and multiplex their output
-ii   sudo                         1.9.17p2-13                amd64  Provide limited super user privileges to specific users
+ii   sudo                         1.9.17p2-14                amd64  Provide limited super user privileges to specific users
 ii   systemd-standalone-sysusers  263-1                      amd64  standalone sysusers binary for use in non-systemd systems
 ii   sysv-rc                      3.18-3                     all    System-V-like runlevel change mechanism
 ii   sysvinit-core                3.18-3                     amd64  System-V-like init
