@@ -36,7 +36,7 @@ ii   grep                      3.12-1                     amd64  GNU grep, egrep
 ii   gzip                      1.14-1                     amd64  GNU compression utilities
 ii   hostname                  3.25                       amd64  utility to set/show the host name or domain name
 ii   init-system-helpers       1.69+nmu3                  all    helper tools for all init systems
-ii   libacl1                   2.4.0-1                    amd64  access control list - shared library
+ii   libacl1                   2.4.0-2                    amd64  access control list - shared library
 ii   libapt-pkg7.0             3.3.9                      amd64  package management runtime library
 ii   libattr1                  1:2.6.0-1                  amd64  filesystem extended attributes handling - shared library
 ii   libaudit-common           1:4.2.2-1                  all    Dynamic library for security auditing - common files
@@ -44,9 +44,9 @@ ii   libaudit1                 1:4.2.2-1                  amd64  Dynamic library
 ii   libblkid1                 2.42.4-1                   amd64  block device ID library
 ii   libbsd0                   0.12.2-3                   amd64  utility functions from BSD systems - shared library
 ii   libbz2-1.0                1.0.8-7                    amd64  high-quality block-sorting file compressor library - runtime
-ii   libc-bin                  2.44-6                     amd64  GNU C Library: Binaries
-ii   libc-gconv-modules-extra  2.44-6                     amd64  GNU C Library: Non-essential gconv modules
-ii   libc6                     2.44-6                     amd64  GNU C Library: Shared libraries
+ii   libc-bin                  2.44-7                     amd64  GNU C Library: Binaries
+ii   libc-gconv-modules-extra  2.44-7                     amd64  GNU C Library: Non-essential gconv modules
+ii   libc6                     2.44-7                     amd64  GNU C Library: Shared libraries
 ii   libcap-ng0                1.0-3                      amd64  alternate POSIX capabilities library
 ii   libcap2                   1:2.78-1+b3                amd64  POSIX 1003.1e capabilities (library)
 ii   libcrypt1                 1:4.5.2+20251210-1         amd64  libcrypt shared library
