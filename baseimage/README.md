@@ -69,7 +69,7 @@ ii   bsdextrautils                2.42.4-1                   amd64  extra utilit
 ii   bsdutils                     1:2.42.4-1                 amd64  basic utilities from 4.4BSD-Lite
 ii   bzip2                        1.0.8-7                    amd64  high-quality block-sorting file compressor - utilities
 ii   ca-certificates              20261130                   all    Common CA certificates
-ii   coreutils                    9.12-0.3                   amd64  GNU core utilities
+ii   coreutils                    9.12-0.3+b1                amd64  GNU core utilities
 ii   cron                         3.0pl1-214                 amd64  process scheduling daemon
 ii   cron-daemon-common           3.0pl1-214                 all    process scheduling daemon's configuration files
 ii   curl                         8.24.0-1                   amd64  command line tool for transferring data with URL syntax
@@ -125,14 +125,14 @@ ii   libgdbm-compat4t64           1.26-1+b2                  amd64  GNU dbm data
 ii   libgdbm6t64                  1.26-1+b2                  amd64  GNU dbm database routines (runtime version) 
 ii   libgmp10                     2:6.3.0+dfsg-6             amd64  Multiprecision arithmetic library
 ii   libgnutls30t64               3.8.14-2                   amd64  GNU TLS library - main runtime library
-ii   libgssapi-krb5-2             1.22.3-1                   amd64  MIT Kerberos runtime libraries - krb5 GSS-API Mechanism
+ii   libgssapi-krb5-2             1.22.3-1+b1                amd64  MIT Kerberos runtime libraries - krb5 GSS-API Mechanism
 ii   libhogweed6t64               3.10.2-1+b1                amd64  low level cryptographic library (public-key cryptos)
 ii   libidn2-0                    2.3.8-5                    amd64  Internationalized domain names (IDNA2008/TR46) library
 ii   libjson-c5                   0.19+ds-1                  amd64  JSON manipulation library - shared library
-ii   libk5crypto3                 1.22.3-1                   amd64  MIT Kerberos runtime libraries - Crypto Library
+ii   libk5crypto3                 1.22.3-1+b1                amd64  MIT Kerberos runtime libraries - Crypto Library
 ii   libkeyutils1                 1.6.3-6+b2                 amd64  Linux Key Management Utilities (library)
-ii   libkrb5-3                    1.22.3-1                   amd64  MIT Kerberos runtime libraries
-ii   libkrb5support0              1.22.3-1                   amd64  MIT Kerberos runtime libraries - Support library
+ii   libkrb5-3                    1.22.3-1+b1                amd64  MIT Kerberos runtime libraries
+ii   libkrb5support0              1.22.3-1+b1                amd64  MIT Kerberos runtime libraries - Support library
 ii   libldap2                     2.6.16+dfsg-1              amd64  OpenLDAP libraries
 ii   liblmdb0                     0.9.35-1                   amd64  Lightning Memory-Mapped Database shared library
 ii   liblognorm5                  2.1.1-1                    amd64  log normalizing library
@@ -154,7 +154,7 @@ ii   libpam-modules-bin           1.7.0-8                    amd64  Pluggable Au
 ii   libpam-runtime               1.7.0-8                    all    Runtime support for the PAM library
 ii   libpam0g                     1.7.0-8                    amd64  Pluggable Authentication Modules library
 ii   libpcre2-8-0                 10.49-1                    amd64  New Perl Compatible Regular Expression Library- 8 bit runtime files
-ii   libperl5.44                  5.44.0-3                   amd64  shared Perl library
+ii   libperl5.44                  5.44.0-4                   amd64  shared Perl library
 ii   libpipeline1                 1.5.8-3                    amd64  Unix process pipeline manipulation library
 ii   libpopt0                     1.19+dfsg-3                amd64  lib for parsing cmdline parameters
 ii   libproc2-1                   2:4.0.8-2                  amd64  library for accessing process information from /proc
@@ -171,6 +171,7 @@ ii   libsmartcols1                2.42.4-1                   amd64  smart column
 ii   libsqlite3-0                 3.55.0-1                   amd64  SQLite 3 shared library
 ii   libssh2-1t64                 1.11.1-6                   amd64  SSH2 client-side library
 ii   libssl3t64                   3.6.5-2                    amd64  Secure Sockets Layer toolkit - shared libraries
+ii   libssl4                      4.0.4-2                    amd64  Secure Sockets Layer toolkit - shared libraries
 ii   libstdc++6                   17-20261212-2              amd64  GNU Standard C++ Library v3
 ii   libsystemd0                  263-1                      amd64  systemd utility library
 ii   libtasn1-6                   4.21.0-2+b1                amd64  Manage ASN.1 structures (runtime)
@@ -200,13 +201,13 @@ ii   net-tools                    2.10-2                     amd64  NET-3 networ
 ii   openssh-common               1:10.6p2-2                 amd64  common files for OpenSSH
 ii   openssh-server               1:10.6p2-2                 amd64  secure shell (SSH) server, for secure access from remote machines
 ii   openssh-sftp-server          1:10.6p2-2                 amd64  secure shell (SSH) sftp server module, for SFTP access from remote machines
-ii   openssl                      3.6.5-2                    amd64  Secure Sockets Layer toolkit - cryptographic utility
-ii   openssl-provider-legacy      3.6.5-2                    amd64  Secure Sockets Layer toolkit - cryptographic utility
+ii   openssl                      4.0.4-2                    amd64  Secure Sockets Layer toolkit - cryptographic utility
+ii   openssl-provider-legacy      4.0.4-2                    amd64  Secure Sockets Layer toolkit - cryptographic utility
 ii   orphan-sysvinit-scripts      0.26                       all    Orphaned System-V-like init scripts
 ii   passwd                       1:4.20.5-1                 amd64  change and administer password and group data
-ii   perl                         5.44.0-3                   amd64  Larry Wall's Practical Extraction and Report Language
-ii   perl-base                    5.44.0-3                   amd64  minimal Perl system
-ii   perl-modules-5.44            5.44.0-3                   all    Core Perl modules
+ii   perl                         5.44.0-4                   amd64  Larry Wall's Practical Extraction and Report Language
+ii   perl-base                    5.44.0-4                   amd64  minimal Perl system
+ii   perl-modules-5.44            5.44.0-4                   all    Core Perl modules
 ii   procps                       2:4.0.8-2                  amd64  /proc file system utilities
 ii   rsyslog                      8.2612.1-1                 amd64  reliable system and kernel logging daemon
 ii   runit-helper                 2.16.7                     all    dh-runit implementation detail
