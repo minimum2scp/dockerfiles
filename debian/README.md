@@ -23,7 +23,7 @@ ii   base-files                14.2                       amd64  Debian base sys
 ii   base-passwd               3.6.8                      amd64  Debian base system master password and group files
 ii   bash                      5.3-4+b2                   amd64  GNU Bourne Again SHell
 ii   bsdutils                  1:2.42.4-1                 amd64  basic utilities from 4.4BSD-Lite
-ii   coreutils                 9.12-0.3                   amd64  GNU core utilities
+ii   coreutils                 9.12-0.3+b1                amd64  GNU core utilities
 ii   dash                      0.5.12-13                  amd64  POSIX-compliant shell
 ii   debconf                   1.5.92                     all    Debian configuration management system
 ii   debian-archive-keyring    2025.1                     all    OpenPGP archive certificates of the Debian archive
@@ -85,7 +85,7 @@ ii   libxxhash0                0.8.3-2+b2                 amd64  shared library 
 ii   libzstd1                  1.6.0+dfsg-1               amd64  fast lossless compression algorithm
 ii   login                     1:4.16.0-2+really2.42.4-1  amd64  system login tools
 ii   login.defs                1:4.20.5-1                 all    system user management configuration
-ii   mawk                      1.3.4.20260302-2           amd64  Pattern scanning and text processing language
+ii   mawk                      1.3.4.20261228-1           amd64  Pattern scanning and text processing language
 ii   mount                     2.42.4-1                   amd64  tools for mounting and manipulating filesystems
 ii   ncurses-base              6.6+20260608-2             all    basic terminal type definitions
 ii   ncurses-bin               6.6+20260608-2             amd64  terminal-related programs and man pages
