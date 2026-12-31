@@ -61,7 +61,7 @@ installed packages:
 
 ```
 ii   adduser                      3.162                      all    add and remove users and groups
-ii   apt                          3.3.9                      amd64  commandline package manager
+ii   apt                          3.3.9+b2                   amd64  commandline package manager
 ii   base-files                   14.2                       amd64  Debian base system miscellaneous files
 ii   base-passwd                  3.6.8                      amd64  Debian base system master password and group files
 ii   bash                         5.3-4+b2                   amd64  GNU Bourne Again SHell
@@ -93,10 +93,10 @@ ii   initscripts                  3.18-3                     all    scripts for 
 ii   insserv                      1.27.0-1                   amd64  boot sequence organizer using LSB init.d script dependency information
 ii   libacl1                      2.4.0-2                    amd64  access control list - shared library
 ii   libapparmor1                 5.0.2-8                    amd64  changehat AppArmor library
-ii   libapt-pkg7.0                3.3.9                      amd64  package management runtime library
+ii   libapt-pkg7.0                3.3.9+b2                   amd64  package management runtime library
 ii   libattr1                     1:2.6.0-1                  amd64  filesystem extended attributes handling - shared library
 ii   libaudit-common              1:4.2.2-1                  all    Dynamic library for security auditing - common files
-ii   libaudit1                    1:4.2.2-1                  amd64  Dynamic library for security auditing
+ii   libaudit1                    1:4.2.2-1+b1               amd64  Dynamic library for security auditing
 ii   libblkid1                    2.42.4-1                   amd64  block device ID library
 ii   libbrotli1                   1.2.1-1                    amd64  library implementing brotli encoder and decoder (shared libraries)
 ii   libbsd0                      0.12.2-3                   amd64  utility functions from BSD systems - shared library
@@ -119,7 +119,7 @@ ii   libestr0                     0.1.11-2+b2                amd64  Helper funct
 ii   libexpat1                    2.11.0-2                   amd64  XML parsing C library - runtime library
 ii   libfastjson4                 1.2609.0-1                 amd64  fast json library for C
 ii   libffi8                      3.8.3-2                    amd64  Foreign Function Interface library runtime
-ii   libfido2-1                   1.17.0-2                   amd64  library for generating and verifying FIDO 2.0 objects
+ii   libfido2-1                   1.17.0-2+b1                amd64  library for generating and verifying FIDO 2.0 objects
 ii   libgcc-s1                    17-20261212-2              amd64  GCC support library
 ii   libgdbm-compat4t64           1.26-1+b2                  amd64  GNU dbm database routines (legacy support runtime version) 
 ii   libgdbm6t64                  1.26-1+b2                  amd64  GNU dbm database routines (runtime version) 
@@ -133,7 +133,7 @@ ii   libk5crypto3                 1.22.3-1+b1                amd64  MIT Kerberos
 ii   libkeyutils1                 1.6.3-6+b2                 amd64  Linux Key Management Utilities (library)
 ii   libkrb5-3                    1.22.3-1+b1                amd64  MIT Kerberos runtime libraries
 ii   libkrb5support0              1.22.3-1+b1                amd64  MIT Kerberos runtime libraries - Support library
-ii   libldap2                     2.6.16+dfsg-1              amd64  OpenLDAP libraries
+ii   libldap2                     2.6.16+dfsg-1+b1           amd64  OpenLDAP libraries
 ii   liblmdb0                     0.9.35-1                   amd64  Lightning Memory-Mapped Database shared library
 ii   liblognorm5                  2.1.1-1                    amd64  log normalizing library
 ii   liblz4-1                     1.11.1-2                   amd64  Fast LZ compression algorithm library - runtime
@@ -159,8 +159,8 @@ ii   libpipeline1                 1.5.8-3                    amd64  Unix process
 ii   libpopt0                     1.19+dfsg-3                amd64  lib for parsing cmdline parameters
 ii   libproc2-1                   2:4.0.8-2                  amd64  library for accessing process information from /proc
 ii   libpsl5t64                   0.23.3-1                   amd64  Library for Public Suffix List (shared libraries)
-ii   libsasl2-2                   2.1.28+dfsg1-13            amd64  Cyrus SASL - authentication abstraction library
-ii   libsasl2-modules-db          2.1.28+dfsg1-13            amd64  Cyrus SASL - pluggable authentication modules (DB)
+ii   libsasl2-2                   2.1.28+dfsg1-13+b1         amd64  Cyrus SASL - authentication abstraction library
+ii   libsasl2-modules-db          2.1.28+dfsg1-13+b1         amd64  Cyrus SASL - pluggable authentication modules (DB)
 ii   libseccomp2                  2.6.2-2                    amd64  high level interface to Linux seccomp filter
 ii   libselinux1                  3.12-1                     amd64  SELinux runtime shared libraries
 ii   libsemanage-common           3.12-1                     all    Common files for SELinux policy management libraries
@@ -170,16 +170,15 @@ ii   libslang2                    2.3.3-8                    amd64  S-Lang progr
 ii   libsmartcols1                2.42.4-1                   amd64  smart column output alignment library
 ii   libsqlite3-0                 3.55.0-1                   amd64  SQLite 3 shared library
 ii   libssh2-1t64                 1.11.1-6+b1                amd64  SSH2 client-side library
-ii   libssl3t64                   3.6.5-2                    amd64  Secure Sockets Layer toolkit - shared libraries
 ii   libssl4                      4.0.4-2                    amd64  Secure Sockets Layer toolkit - shared libraries
 ii   libstdc++6                   17-20261212-2              amd64  GNU Standard C++ Library v3
-ii   libsystemd0                  263-1                      amd64  systemd utility library
+ii   libsystemd0                  263-1+b1                   amd64  systemd utility library
 ii   libtasn1-6                   4.21.0-2+b1                amd64  Manage ASN.1 structures (runtime)
 ii   libtext-charwidth-perl       0.04-12+b2                 amd64  get display widths of characters on the terminal
 ii   libtext-wrapi18n-perl        0.06-11                    all    internationalized substitute of Text::Wrap
 ii   libtinfo6                    6.6+20260608-2             amd64  shared low-level terminfo library for terminal handling
 ii   libuchardet0                 0.0.8-2+b2                 amd64  universal charset detection library - shared library
-ii   libudev1                     263-1                      amd64  libudev shared library
+ii   libudev1                     263-1+b1                   amd64  libudev shared library
 ii   libunistring5                1.4.2-1                    amd64  Unicode string library for C
 ii   libuuid1                     2.42.4-1                   amd64  Universally Unique ID library
 ii   libwrap0                     7.6.q-37                   amd64  Wietse Venema's TCP wrappers library
@@ -215,8 +214,8 @@ ii   sed                          4.9-3                      amd64  GNU stream e
 ii   sensible-utils               0.0.26                     all    Utilities for sensible alternative selection
 ii   sqv                          1.5.0-1                    amd64  OpenPGP signature verification program from Sequoia
 ii   startpar                     0.67-1                     amd64  run processes in parallel and multiplex their output
-ii   sudo                         1.9.17p2-14                amd64  Provide limited super user privileges to specific users
-ii   systemd-standalone-sysusers  263-1                      amd64  standalone sysusers binary for use in non-systemd systems
+ii   sudo                         1.9.17p2-14+b1             amd64  Provide limited super user privileges to specific users
+ii   systemd-standalone-sysusers  263-1+b1                   amd64  standalone sysusers binary for use in non-systemd systems
 ii   sysv-rc                      3.18-3                     all    System-V-like runlevel change mechanism
 ii   sysvinit-core                3.18-3                     amd64  System-V-like init
 ii   sysvinit-utils               3.18-3                     amd64  System-V-like utilities
