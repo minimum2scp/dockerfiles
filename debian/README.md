@@ -18,7 +18,7 @@ $ rake mkimage TAG=minimum2scp/debian:latest
 installed packages:
 
 ```
-ii   apt                       3.3.9                      amd64  commandline package manager
+ii   apt                       3.3.9+b2                   amd64  commandline package manager
 ii   base-files                14.2                       amd64  Debian base system miscellaneous files
 ii   base-passwd               3.6.8                      amd64  Debian base system master password and group files
 ii   bash                      5.3-4+b2                   amd64  GNU Bourne Again SHell
@@ -37,10 +37,10 @@ ii   gzip                      1.14-1                     amd64  GNU compression
 ii   hostname                  3.25                       amd64  utility to set/show the host name or domain name
 ii   init-system-helpers       1.69+nmu3                  all    helper tools for all init systems
 ii   libacl1                   2.4.0-2                    amd64  access control list - shared library
-ii   libapt-pkg7.0             3.3.9                      amd64  package management runtime library
+ii   libapt-pkg7.0             3.3.9+b2                   amd64  package management runtime library
 ii   libattr1                  1:2.6.0-1                  amd64  filesystem extended attributes handling - shared library
 ii   libaudit-common           1:4.2.2-1                  all    Dynamic library for security auditing - common files
-ii   libaudit1                 1:4.2.2-1                  amd64  Dynamic library for security auditing
+ii   libaudit1                 1:4.2.2-1+b1               amd64  Dynamic library for security auditing
 ii   libblkid1                 2.42.4-1                   amd64  block device ID library
 ii   libbsd0                   0.12.2-3                   amd64  utility functions from BSD systems - shared library
 ii   libbz2-1.0                1.0.8-7                    amd64  high-quality block-sorting file compressor library - runtime
@@ -74,12 +74,11 @@ ii   libsemanage-common        3.12-1                     all    Common files fo
 ii   libsemanage2              3.12-1                     amd64  SELinux policy management library
 ii   libsepol2                 3.12-1                     amd64  SELinux library for manipulating binary security policies
 ii   libsmartcols1             2.42.4-1                   amd64  smart column output alignment library
-ii   libssl3t64                3.6.5-2                    amd64  Secure Sockets Layer toolkit - shared libraries
 ii   libssl4                   4.0.4-2                    amd64  Secure Sockets Layer toolkit - shared libraries
 ii   libstdc++6                17-20261212-2              amd64  GNU Standard C++ Library v3
-ii   libsystemd0               263-1                      amd64  systemd utility library
+ii   libsystemd0               263-1+b1                   amd64  systemd utility library
 ii   libtinfo6                 6.6+20260608-2             amd64  shared low-level terminfo library for terminal handling
-ii   libudev1                  263-1                      amd64  libudev shared library
+ii   libudev1                  263-1+b1                   amd64  libudev shared library
 ii   libuuid1                  2.42.4-1                   amd64  Universally Unique ID library
 ii   libxxhash0                0.8.3-2+b2                 amd64  shared library for xxhash
 ii   libzstd1                  1.6.0+dfsg-1               amd64  fast lossless compression algorithm
