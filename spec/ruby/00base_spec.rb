@@ -30,7 +30,7 @@ describe 'minimum2scp/ruby' do
       end
     end
 
-    %w[libssl3t64].each do |pkg|
+    %w[libssl4].each do |pkg|
       describe package(pkg) do
         it { should be_installed }
       end

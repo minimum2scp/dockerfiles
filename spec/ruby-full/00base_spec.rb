@@ -22,31 +22,40 @@ describe 'minimum2scp/ruby-full' do
 
     [
       {
-        ruby: '3.4.7',
-        desc: 'ruby 3.4.7 (2025-10-08 revision 7a5688e2a2) +PRISM [x86_64-linux]',
-        rubygems_version: '3.7.2',
+        ruby: '4.1.0',
+        desc: 'ruby 4.1.0 (2026-12-25 revision 149c31e378) +PRISM [x86_64-linux]',
+        rubygems_version: '4.1.4',
         gems: [
-          {name: 'bundler', version: 'default: 2.7.2'},
+          {name: 'bundler', version: 'default: 4.1.4'},
         ],
-        openssl_version: '3.5.4'
+        openssl_version: '4.0.4'
       },
       {
-        ruby: '3.3.10',
-        desc: 'ruby 3.3.10 (2025-10-23 revision 343ea05002) [x86_64-linux]',
-        rubygems_version: '3.7.2',
+        ruby: '4.0.10',
+        desc: 'ruby 4.0.10 (2026-11-19 revision a704b7cd95) +PRISM [x86_64-linux]',
+        rubygems_version: '4.1.4',
         gems: [
-          {name: 'bundler', version: 'default: 2.7.2'},
+          {name: 'bundler', version: 'default: 4.1.4'},
         ],
-        openssl_version: '3.5.4'
+        openssl_version: '4.0.4'
       },
       {
-        ruby: '3.2.9',
-        desc: 'ruby 3.2.9 (2025-07-24 revision 8f611e0c46) [x86_64-linux]',
-        rubygems_version: '3.7.2',
+        ruby: '3.4.13',
+        desc: 'ruby 3.4.13 (2026-11-19 revision 48857d6f2e) +PRISM [x86_64-linux]',
+        rubygems_version: '4.1.4',
         gems: [
-          {name: 'bundler', version: 'default: 2.7.2'},
+          {name: 'bundler', version: 'default: 4.1.4'},
         ],
-        openssl_version: '3.5.4'
+        openssl_version: '4.0.4'
+      },
+      {
+        ruby: '3.3.14',
+        desc: 'ruby 3.3.14 (2026-11-19 revision f4c37f481b) [x86_64-linux]',
+        rubygems_version: '4.1.4',
+        gems: [
+          {name: 'bundler', version: 'default: 4.1.4'},
+        ],
+        openssl_version: '4.0.4'
       },
     ].each do |v|
       describe command("rbenv versions --bare --skip-aliases") do

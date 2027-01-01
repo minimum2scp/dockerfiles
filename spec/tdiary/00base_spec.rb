@@ -38,7 +38,7 @@ describe 'minimum2scp/tdiary' do
 
       describe command('rbenv version-name') do
         let(:login_shell){ true }
-        its(:stdout){ should eq "3.4.7\n" }
+        its(:stdout){ should eq "3.4.13\n" }
       end
 
       %w[
